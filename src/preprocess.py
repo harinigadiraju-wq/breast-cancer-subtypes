@@ -26,7 +26,7 @@ SUBTYPES = ["LumA", "LumB", "Her2", "Basal", "Normal"]
 def load(proc_dir, name):
     """Return (expression DataFrame, label Series) for 'tcga' or 'metabric'."""
     X = pd.read_parquet(os.path.join(proc_dir, f"{name}_expr.parquet"))
-    X.index = pd.Index(np.asarray(X.index, dtype=object))
+    X.index = pd.Index(np.asarray(X.index, dtype=object))      # plain NumPy strings, not Arrow
     X.columns = pd.Index(np.asarray(X.columns, dtype=object))
     y = pd.read_csv(os.path.join(proc_dir, f"{name}_labels.csv"), index_col=0)["subtype"]
     y = pd.Series(np.asarray(y.loc[X.index], dtype=object), index=X.index, name="subtype")

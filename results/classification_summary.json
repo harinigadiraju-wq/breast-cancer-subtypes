@@ -1,0 +1,28 @@
+{
+  "n_train": 784,
+  "n_test": 197,
+  "n_candidate_genes": 17652,
+  "best_model_on_test": "Logistic regression (L2)",
+  "n_shared_genes_metabric": 15128,
+  "pam50_genes_found": 50,
+  "lasso": {
+    "candidate_genes": 2000,
+    "pam50_in_candidates": 20,
+    "genes_picked": 247,
+    "pam50_picked": 10,
+    "pam50_picked_list": [
+      "ESR1",
+      "FGFR4",
+      "FOXC1",
+      "KRT17",
+      "KRT5",
+      "MAPT",
+      "MLPH",
+      "MYBL2",
+      "NAT1",
+      "PGR"
+    ],
+    "hypergeom_p": 4.136993975377797e-05,
+    "expected_by_chance": 2.47
+  }
+}

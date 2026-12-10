@@ -1,0 +1,11 @@
+{
+  "stability": {
+    "mean_pairwise_ARI": 0.8265017399628728,
+    "min_pairwise_ARI": 0.6791254727974003,
+    "ARI_vs_PAM50_mean": 0.338340660124259,
+    "ARI_vs_PAM50_sd": 0.004707955865404446
+  },
+  "best_gmm_k_by_bic": 8,
+  "best_silhouette_k": 2,
+  "best_ARI_k": 4
+}
